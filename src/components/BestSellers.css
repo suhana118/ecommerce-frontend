@@ -1,0 +1,372 @@
+/* =========================
+   BEST SELLERS
+========================= */
+
+.best-sellers {
+  width: 100%;
+  padding: 45px 7% 50px;
+  background: #fff;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.best-sellers-heading {
+  margin-bottom: 35px;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+.best-sellers-heading h2 {
+  margin: 0 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: 500;
+  color: #333;
+}
+
+.best-sellers-heading p {
+  margin: 0;
+  font-size: 9px;
+  line-height: 1.5;
+  color: #999;
+}
+
+/* =========================
+   PRODUCTS GRID
+========================= */
+
+.best-sellers-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+  align-items: center;
+}
+
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.best-seller-card {
+  position: relative;
+  width: 100%;
+  height: 270px;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #f7f7f7;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+/* =========================
+   PRODUCT IMAGE
+========================= */
+
+.best-seller-image {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.best-seller-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transform: scale(1.15);
+  transition: transform 0.4s ease;
+}
+
+.best-seller-card:hover .best-seller-image img {
+  transform: scale(1.18);
+}
+
+/* =========================
+   WISHLIST BUTTON
+========================= */
+
+.best-seller-wishlist {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  color: #222;
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  transition: 0.25s ease;
+}
+
+/* Click cheythal red heart */
+.best-seller-wishlist.active-wishlist {
+  color: red !important;
+}
+
+/* Hover-il black background venda */
+.best-seller-wishlist:hover {
+  background: rgba(255, 255, 255, 0.95);
+  color: #222;
+  transform: scale(1.08);
+}
+
+/* Red heart hover cheythalum red thanne */
+.best-seller-wishlist.active-wishlist:hover {
+  background: rgba(255, 255, 255, 0.95);
+  color: red !important;
+  transform: scale(1.08);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.best-sellers-button {
+  margin-top: 30px;
+  padding: 9px 30px;
+  border: none;
+  border-radius: 3px;
+  background: #000;
+  color: #fff;
+  font-size: 9px;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: 0.25s ease;
+}
+
+.best-sellers-button:hover {
+  opacity: 0.8;
+}
+
+/* =========================
+   LARGE TABLET
+========================= */
+
+@media (max-width: 1100px) {
+  .best-sellers {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .best-sellers-grid {
+    gap: 25px;
+  }
+
+  .best-seller-card {
+    height: 250px;
+    border-radius: 20px;
+  }
+
+  .best-sellers-heading h2 {
+    font-size: 28px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .best-sellers {
+    padding: 45px 5% 55px;
+  }
+
+  .best-sellers-heading {
+    margin-bottom: 30px;
+  }
+
+  .best-sellers-heading h2 {
+    font-size: 26px;
+  }
+
+  .best-sellers-heading p {
+    font-size: 8px;
+  }
+
+  .best-sellers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 20px;
+  }
+
+  .best-seller-card {
+    height: 240px;
+    border-radius: 18px;
+  }
+
+  .best-seller-wishlist {
+    width: 30px;
+    height: 30px;
+    top: 10px;
+    right: 10px;
+    font-size: 18px;
+  }
+
+  .best-sellers-button {
+    margin-top: 28px;
+    padding: 9px 28px;
+    font-size: 8px;
+  }
+}
+
+/* =========================
+   SMALL TABLET
+========================= */
+
+@media (max-width: 768px) {
+  .best-sellers {
+    padding: 40px 25px 55px;
+  }
+
+  .best-sellers-heading {
+    margin-bottom: 28px;
+  }
+
+  .best-sellers-heading h2 {
+    font-size: 24px;
+  }
+
+  .best-sellers-heading p {
+    font-size: 8px;
+    line-height: 1.6;
+  }
+
+  .best-sellers-heading p br {
+    display: none;
+  }
+
+  .best-sellers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 15px;
+  }
+
+  .best-seller-card {
+    height: 210px;
+    border-radius: 16px;
+  }
+
+  .best-seller-wishlist {
+    width: 29px;
+    height: 29px;
+    top: 8px;
+    right: 8px;
+    font-size: 17px;
+  }
+
+  .best-sellers-button {
+    margin-top: 28px;
+    padding: 9px 26px;
+    font-size: 8px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .best-sellers {
+    padding: 40px 20px 50px;
+  }
+
+  .best-sellers-heading {
+    margin-bottom: 25px;
+    padding: 0 5px;
+  }
+
+  .best-sellers-heading h2 {
+    font-size: 22px;
+    margin-bottom: 7px;
+  }
+
+  .best-sellers-heading p {
+    font-size: 7.5px;
+    line-height: 1.7;
+  }
+
+  .best-sellers-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .best-seller-card {
+    width: 100%;
+    height: 250px;
+    border-radius: 18px;
+  }
+
+  .best-seller-wishlist {
+    width: 32px;
+    height: 32px;
+    top: 10px;
+    right: 10px;
+    font-size: 19px;
+  }
+
+  .best-sellers-button {
+    margin-top: 25px;
+    padding: 9px 25px;
+    font-size: 8px;
+  }
+}
+
+/* =========================
+   VERY SMALL MOBILE
+========================= */
+
+@media (max-width: 400px) {
+  .best-sellers {
+    padding: 35px 15px 45px;
+  }
+
+  .best-sellers-heading {
+    margin-bottom: 22px;
+  }
+
+  .best-sellers-heading h2 {
+    font-size: 20px;
+  }
+
+  .best-sellers-heading p {
+    font-size: 7px;
+  }
+
+  .best-sellers-grid {
+    gap: 15px;
+  }
+
+  .best-seller-card {
+    height: 220px;
+    border-radius: 15px;
+  }
+
+  .best-seller-wishlist {
+    width: 30px;
+    height: 30px;
+    top: 9px;
+    right: 9px;
+    font-size: 18px;
+  }
+
+  .best-sellers-button {
+    margin-top: 22px;
+    padding: 8px 23px;
+    font-size: 7.5px;
+  }
+}

@@ -1,0 +1,893 @@
+/* =========================================
+   NEW ARRIVALS PAGE
+========================================= */
+
+.new-arrivals-page {
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  padding: 0 0 70px;
+  box-sizing: border-box;
+
+  background-color: #dcdcd9 !important;
+
+  background-image: linear-gradient(
+    110deg,
+    #a8a8a6 0%,
+    #c2c2c0 38%,
+    #e1e1df 68%,
+    #f7f7f5 100%
+  ) !important;
+
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 100% 100% !important;
+
+  color: #111111;
+}
+
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.new-arrivals-page-heading {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+
+  padding: 55px 20px 32px;
+
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.new-arrivals-page-heading h1 {
+  margin: 0;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: -0.4px;
+
+  color: #111111;
+}
+
+.new-arrivals-page-description {
+  max-width: 600px;
+  margin: 12px auto 24px;
+
+  color: #555555;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   MEN / WOMEN BUTTONS
+========================================= */
+
+.fashion-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.fashion-btn {
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.48);
+  color: #222222;
+
+  padding: 8px 18px;
+  border-radius: 7px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.fashion-btn:hover {
+  background: rgba(255, 255, 255, 0.75);
+  transform: translateY(-1px);
+}
+
+.fashion-btn.active {
+  background: #202020;
+  border-color: #202020;
+  color: #ffffff;
+}
+
+
+/* =========================================
+   PRODUCTS CONTAINER
+========================================= */
+
+.new-arrivals-page-products {
+  width: 88%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   FILTER BAR
+========================================= */
+
+.shop-filter-bar {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 14px 20px;
+  margin-bottom: 35px;
+
+  background: rgba(255, 255, 255, 0.25);
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 10px;
+
+  box-shadow: 0 5px 16px rgba(50, 50, 50, 0.04);
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   FILTER LEFT
+========================================= */
+
+.filter-left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.filter-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #222222;
+}
+
+
+/* =========================================
+   SELECT
+========================================= */
+
+.filter-left select,
+.sort-by select {
+  width: auto;
+
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  background-color: transparent !important;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+  color: #444444;
+
+  cursor: pointer;
+
+  padding: 0 18px 0 0 !important;
+  margin: 0;
+
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='5' viewBox='0 0 7 5'%3E%3Cpath d='M1 1L3.5 3.5L6 1' fill='none' stroke='%23555' stroke-width='1'/%3E%3C/svg%3E") !important;
+
+  background-repeat: no-repeat !important;
+  background-position: right center !important;
+  background-size: 7px 5px !important;
+}
+
+
+/* =========================================
+   FILTER RIGHT
+========================================= */
+
+.filter-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.sort-by {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.sort-by span {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+  color: #555555;
+}
+
+.product-count {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.6px;
+  color: #555555;
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   PRODUCT GRID
+========================================= */
+
+.new-arrivals-page-grid {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  column-gap: 28px;
+  row-gap: 55px;
+
+  align-items: start;
+}
+
+.new-arrivals-page-grid > * {
+  width: 100%;
+  min-width: 0;
+}
+
+
+/* =========================================
+   PRODUCT CARD
+========================================= */
+
+.new-arrivals-page-grid .product-card {
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+
+  text-decoration: none;
+  color: inherit;
+
+  cursor: pointer;
+
+  border-radius: 8px;
+  overflow: hidden;
+
+  transition: transform 0.25s ease;
+}
+
+.new-arrivals-page-grid .product-card:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   PRODUCT IMAGE CARD
+   STABLE IMAGE AREA
+========================================= */
+
+.new-arrivals-page-grid .product-image-wrapper {
+  position: relative;
+
+  width: 100%;
+  height: auto;
+
+  aspect-ratio: 0.85;
+
+  overflow: hidden;
+
+  background: #f8f8f8;
+
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 8px;
+
+  box-shadow: 0 4px 14px rgba(50, 50, 50, 0.06);
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   IMPORTANT IMAGE FIX
+========================================= */
+
+.new-arrivals-page-grid .product-image-wrapper .product-image {
+  position: absolute !important;
+
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  min-width: 100% !important;
+  min-height: 100% !important;
+
+  max-width: none !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: block !important;
+
+  object-fit: cover !important;
+  object-position: center center !important;
+
+  transform: none !important;
+
+  transition: transform 0.4s ease;
+}
+
+.new-arrivals-page-grid
+  .product-card:hover
+  .product-image-wrapper
+  .product-image {
+  transform: scale(1.03) !important;
+}
+
+
+/* =========================================
+   WISHLIST BUTTON
+========================================= */
+
+.new-arrivals-page-grid .wishlist-btn {
+  position: absolute;
+
+  top: 12px;
+  right: 12px;
+
+  z-index: 10;
+
+  width: 34px;
+  height: 34px;
+
+  min-width: 34px;
+  min-height: 34px;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 50% !important;
+
+  background: #ffffff;
+
+  font-size: 22px;
+  line-height: 1;
+
+  color: #222222;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: transform 0.2s ease;
+}
+
+.new-arrivals-page-grid .wishlist-btn:hover {
+  transform: scale(1.08);
+}
+
+.new-arrivals-page-grid .wishlist-btn.active-wishlist {
+  color: #e63946;
+}
+
+
+/* =========================================
+   PRODUCT INFORMATION
+========================================= */
+
+.new-arrivals-page-grid .product-info {
+  padding: 13px 3px 0;
+}
+
+.new-arrivals-page-grid .product-info h3 {
+  margin: 0;
+
+  color: #111111;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.new-arrivals-page-grid .product-info p {
+  margin: 6px 0 0;
+
+  color: #333333;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.new-arrivals-page-message {
+  width: 100%;
+  text-align: center;
+
+  padding: 55px 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #666666;
+}
+
+
+/* =========================================
+   PAGINATION
+========================================= */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+  margin-top: 55px;
+}
+
+.pagination button {
+  min-width: 30px;
+  height: 30px;
+
+  padding: 0;
+
+  border: 1px solid transparent;
+  border-radius: 50%;
+
+  background: transparent;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  color: #666666;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #111111;
+}
+
+.pagination button.active-page {
+  background: #202020;
+  border-color: #202020;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.pagination button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.pagination .pagination-arrow {
+  font-size: 13px;
+}
+
+
+/* =========================================
+   1100px
+========================================= */
+
+@media (max-width: 1100px) {
+  .filter-left {
+    gap: 20px;
+  }
+
+  .filter-right {
+    gap: 20px;
+  }
+
+  .new-arrivals-page-grid {
+    column-gap: 20px;
+    row-gap: 45px;
+  }
+}
+
+
+/* =========================================
+   1000px
+========================================= */
+
+@media (max-width: 1000px) {
+  .new-arrivals-page-heading {
+    padding: 55px 20px 30px;
+  }
+
+  .new-arrivals-page-heading h1 {
+    font-size: 31px;
+  }
+
+  .new-arrivals-page-products {
+    width: 90%;
+  }
+
+  .shop-filter-bar {
+    width: 100%;
+  }
+
+  .new-arrivals-page-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 45px;
+  }
+
+  .new-arrivals-page-grid .product-info h3 {
+    font-size: 13px;
+  }
+
+  .new-arrivals-page-grid .product-info p {
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================
+   768px
+========================================= */
+
+@media (max-width: 768px) {
+  .new-arrivals-page-heading {
+    padding: 45px 20px 28px;
+  }
+
+  .new-arrivals-page-heading h1 {
+    font-size: 28px;
+  }
+
+  .new-arrivals-page-description {
+    font-size: 11px;
+  }
+
+  .fashion-buttons {
+    gap: 7px;
+  }
+
+  .fashion-btn {
+    padding: 8px 15px;
+    font-size: 9px;
+  }
+
+  /* FILTER */
+
+  .shop-filter-bar {
+    width: 100%;
+    align-items: flex-start;
+    flex-direction: column;
+
+    gap: 16px;
+
+    padding: 14px 16px;
+    margin-bottom: 30px;
+  }
+
+  .filter-left {
+    width: 100%;
+    gap: 17px;
+    flex-wrap: wrap;
+  }
+
+  .filter-right {
+    width: 100%;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  /* PRODUCTS */
+
+  .new-arrivals-page-products {
+    width: 90%;
+  }
+
+  .new-arrivals-page-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 14px;
+    row-gap: 38px;
+  }
+
+  /* WISHLIST */
+
+  .new-arrivals-page-grid .wishlist-btn {
+    width: 30px;
+    height: 30px;
+
+    min-width: 30px;
+    min-height: 30px;
+
+    top: 9px;
+    right: 9px;
+
+    font-size: 19px;
+  }
+
+  /* INFO */
+
+  .new-arrivals-page-grid .product-info {
+    padding: 10px 2px 0;
+  }
+
+  .new-arrivals-page-grid .product-info h3 {
+    font-size: 11px;
+  }
+
+  .new-arrivals-page-grid .product-info p {
+    font-size: 10px;
+  }
+
+  /* PAGINATION */
+
+  .pagination {
+    gap: 7px;
+    margin-top: 42px;
+  }
+}
+
+
+/* =========================================
+   650px
+========================================= */
+
+@media (max-width: 650px) {
+  .new-arrivals-page-heading {
+    padding: 40px 18px 25px;
+  }
+
+  .new-arrivals-page-heading h1 {
+    font-size: 26px;
+  }
+
+  .new-arrivals-page-description {
+    margin-top: 10px;
+    font-size: 10px;
+  }
+
+  .new-arrivals-page-description br {
+    display: none;
+  }
+
+  .fashion-buttons {
+    gap: 6px;
+  }
+
+  .fashion-btn {
+    padding: 7px 12px;
+    font-size: 8.5px;
+  }
+
+  .new-arrivals-page-products {
+    width: 92%;
+  }
+
+  .shop-filter-bar {
+    width: 100%;
+  }
+
+  .new-arrivals-page-grid {
+    column-gap: 12px;
+    row-gap: 32px;
+  }
+
+  .filter-left {
+    gap: 14px;
+  }
+
+  .filter-right {
+    gap: 12px;
+  }
+
+  .filter-title,
+  .filter-left select,
+  .sort-by span,
+  .sort-by select,
+  .product-count {
+    font-size: 9px;
+  }
+
+  .new-arrivals-page-grid .product-info {
+    padding-top: 8px;
+  }
+
+  .new-arrivals-page-grid .product-info h3 {
+    font-size: 10px;
+  }
+
+  .new-arrivals-page-grid .product-info p {
+    font-size: 9px;
+  }
+
+  .new-arrivals-page-grid .wishlist-btn {
+    width: 28px;
+    height: 28px;
+
+    min-width: 28px;
+    min-height: 28px;
+
+    top: 8px;
+    right: 8px;
+
+    font-size: 18px;
+  }
+
+  .pagination {
+    gap: 6px;
+    margin-top: 35px;
+  }
+}
+
+
+/* =========================================
+   480px
+========================================= */
+
+@media (max-width: 480px) {
+  .new-arrivals-page-heading {
+    padding: 38px 16px 24px;
+  }
+
+  .new-arrivals-page-heading h1 {
+    font-size: 24px;
+  }
+
+  .new-arrivals-page-products {
+    width: 92%;
+  }
+
+  .new-arrivals-page-grid {
+    column-gap: 10px;
+    row-gap: 30px;
+  }
+
+  .new-arrivals-page-grid .wishlist-btn {
+    width: 27px;
+    height: 27px;
+
+    min-width: 27px;
+    min-height: 27px;
+
+    top: 7px;
+    right: 7px;
+
+    font-size: 17px;
+  }
+
+  .new-arrivals-page-grid .product-info h3 {
+    font-size: 9.5px;
+  }
+
+  .new-arrivals-page-grid .product-info p {
+    font-size: 8.5px;
+  }
+}
+
+
+/* =========================================
+   400px
+========================================= */
+
+@media (max-width: 400px) {
+  .new-arrivals-page-heading {
+    padding: 35px 15px 23px;
+  }
+
+  .new-arrivals-page-heading h1 {
+    font-size: 23px;
+  }
+
+  .new-arrivals-page-description {
+    font-size: 9px;
+  }
+
+  .fashion-btn {
+    padding: 7px 10px;
+    font-size: 8px;
+  }
+
+  .new-arrivals-page-products {
+    width: 94%;
+  }
+
+  .new-arrivals-page-grid {
+    column-gap: 10px;
+    row-gap: 28px;
+  }
+
+  .new-arrivals-page-grid .product-info h3 {
+    font-size: 9px;
+  }
+
+  .new-arrivals-page-grid .product-info p {
+    font-size: 8.5px;
+  }
+
+  .filter-left {
+    gap: 11px;
+  }
+
+  .filter-right {
+    gap: 8px;
+  }
+
+  .new-arrivals-page-grid .wishlist-btn {
+    width: 27px;
+    height: 27px;
+
+    min-width: 27px;
+    min-height: 27px;
+
+    top: 7px;
+    right: 7px;
+
+    font-size: 17px;
+  }
+
+  .pagination {
+    gap: 6px;
+  }
+
+  .pagination button {
+    min-width: 25px;
+    height: 25px;
+    font-size: 10px;
+  }
+}
+
+
+/* =========================================
+   360px
+========================================= */
+
+@media (max-width: 360px) {
+  .new-arrivals-page-products {
+    width: 94%;
+  }
+
+  .new-arrivals-page-grid {
+    column-gap: 8px;
+  }
+
+  .new-arrivals-page-grid .product-info h3 {
+    font-size: 8.5px;
+  }
+
+  .new-arrivals-page-grid .product-info p {
+    font-size: 8px;
+  }
+}

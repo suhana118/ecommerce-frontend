@@ -1,0 +1,579 @@
+/* =========================
+   PROFILE PAGE
+========================= */
+
+.profile-page {
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  padding: 35px 7% 45px;
+  background: linear-gradient(
+    110deg,
+    #a8a8a6 0%,
+    #c2c2c0 38%,
+    #e1e1df 68%,
+    #f7f7f5 100%
+  );
+  box-sizing: border-box;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.profile-label {
+  margin: 0 0 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.profile-header h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #111;
+}
+
+.profile-subtitle {
+  margin: 7px 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  color: #666;
+}
+
+
+/* =========================
+   USER SECTION
+========================= */
+
+.profile-user {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 20px 23px;
+
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 11px;
+
+  box-shadow: 0 7px 20px rgba(50, 50, 50, 0.05);
+
+  box-sizing: border-box;
+}
+
+.profile-user-details {
+  min-width: 0;
+}
+
+.profile-welcome {
+  margin: 0 0 5px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 7px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+
+  color: #777;
+}
+
+.profile-user h2 {
+  margin: 0 0 4px;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 400;
+
+  color: #111;
+}
+
+.profile-email {
+  margin: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+
+  color: #666;
+
+  word-break: break-word;
+}
+
+.profile-user-arrow {
+  width: 29px;
+  height: 29px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.35);
+
+  color: #333;
+  font-size: 15px;
+  font-weight: 300;
+}
+
+
+/* =========================
+   PROFILE MENU
+========================= */
+
+.profile-menu {
+  margin-top: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+
+/* =========================
+   PROFILE ITEM
+========================= */
+
+.profile-item {
+  width: 100%;
+  min-height: 68px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 14px 18px;
+
+  background: rgba(255, 255, 255, 0.10);
+
+  border: 1px solid rgba(255, 255, 255, 0.68);
+  border-radius: 9px;
+
+  color: #111;
+  text-decoration: none;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 5px 16px rgba(50, 50, 50, 0.03);
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.profile-item:hover {
+  transform: translateY(-2px);
+
+  background: rgba(255, 255, 255, 0.18);
+
+  box-shadow: 0 8px 20px rgba(50, 50, 50, 0.06);
+}
+
+
+/* =========================
+   ITEM CONTENT
+========================= */
+
+.profile-item-content {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  min-width: 0;
+}
+
+.profile-item-number {
+  width: 25px;
+  height: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.32);
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 7px;
+  letter-spacing: 1px;
+
+  color: #666;
+}
+
+.profile-item-content div {
+  min-width: 0;
+}
+
+.profile-item h3 {
+  margin: 0 0 3px;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  font-weight: 400;
+
+  color: #111;
+}
+
+.profile-item p {
+  margin: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  line-height: 1.5;
+
+  color: #777;
+}
+
+
+/* =========================
+   ARROW
+========================= */
+
+.profile-item-arrow {
+  margin-left: 15px;
+
+  flex-shrink: 0;
+
+  font-size: 15px;
+  font-weight: 300;
+
+  color: #777;
+
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+.profile-item:hover .profile-item-arrow {
+  transform: translateX(5px);
+  color: #111;
+}
+
+
+/* =========================
+   LOGOUT
+========================= */
+
+.logout-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px 18px;
+  border: 1px solid #000;
+  border-radius: 6px;
+  background: black !important;
+  color: white !important;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.18);
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: black !important;
+  color: white !important;
+  border-color: #000000;
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   LOADING / ERROR
+========================= */
+
+.profile-message,
+.profile-error {
+  width: 100%;
+  max-width: 500px;
+
+  margin: 25px auto;
+  padding: 18px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 9px;
+
+  box-sizing: border-box;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+}
+
+.profile-message {
+  color: #666;
+}
+
+.profile-error {
+  color: #b3261e;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .profile-page {
+    padding: 32px 6% 42px;
+  }
+
+  .profile-container {
+    max-width: 720px;
+  }
+
+  .profile-header {
+    margin-bottom: 25px;
+  }
+
+  .profile-header h1 {
+    font-size: 26px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .profile-page {
+    min-height: calc(100vh - 70px);
+    padding: 30px 5% 40px;
+  }
+
+  .profile-container {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .profile-header {
+    margin-bottom: 23px;
+  }
+
+  .profile-label {
+    font-size: 7px;
+    letter-spacing: 1.8px;
+  }
+
+  .profile-header h1 {
+    font-size: 24px;
+    letter-spacing: 0.8px;
+  }
+
+  .profile-subtitle {
+    font-size: 8px;
+    margin-top: 6px;
+  }
+
+
+  /* USER */
+
+  .profile-user {
+    padding: 17px 18px;
+    border-radius: 10px;
+  }
+
+  .profile-welcome {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+  }
+
+  .profile-user h2 {
+    font-size: 16px;
+  }
+
+  .profile-email {
+    font-size: 8px;
+  }
+
+  .profile-user-arrow {
+    width: 27px;
+    height: 27px;
+    font-size: 14px;
+  }
+
+
+  /* MENU */
+
+  .profile-menu {
+    margin-top: 13px;
+    gap: 6px;
+  }
+
+  .profile-item {
+    min-height: 62px;
+    padding: 12px 14px;
+    border-radius: 8px;
+  }
+
+  .profile-item-content {
+    gap: 11px;
+  }
+
+  .profile-item-number {
+    width: 23px;
+    height: 23px;
+    font-size: 7px;
+  }
+
+  .profile-item h3 {
+    font-size: 12px;
+    margin-bottom: 3px;
+  }
+
+  .profile-item p {
+    font-size: 7.5px;
+  }
+
+  .profile-item-arrow {
+    font-size: 14px;
+    margin-left: 10px;
+  }
+
+
+  /* LOGOUT */
+
+  .logout-btn {
+    margin-top: 15px;
+    padding: 12px;
+
+    background: #000000;
+    color: #ffffff;
+
+    font-size: 8px;
+    letter-spacing: 1.7px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 400px) {
+  .profile-page {
+    padding: 27px 15px 35px;
+  }
+
+  .profile-header {
+    margin-bottom: 21px;
+  }
+
+  .profile-header h1 {
+    font-size: 22px;
+  }
+
+  .profile-subtitle {
+    font-size: 7.5px;
+  }
+
+
+  /* USER */
+
+  .profile-user {
+    padding: 15px;
+  }
+
+  .profile-welcome {
+    font-size: 6.5px;
+  }
+
+  .profile-user h2 {
+    font-size: 15px;
+  }
+
+  .profile-email {
+    font-size: 8px;
+  }
+
+  .profile-user-arrow {
+    width: 26px;
+    height: 26px;
+    font-size: 13px;
+  }
+
+
+  /* MENU */
+
+  .profile-menu {
+    gap: 5px;
+  }
+
+  .profile-item {
+    min-height: 59px;
+    padding: 11px 12px;
+  }
+
+  .profile-item-content {
+    gap: 10px;
+  }
+
+  .profile-item-number {
+    width: 22px;
+    height: 22px;
+  }
+
+  .profile-item h3 {
+    font-size: 11px;
+  }
+
+  .profile-item p {
+    font-size: 7px;
+  }
+
+  .profile-item-arrow {
+    font-size: 13px;
+    margin-left: 8px;
+  }
+
+
+  /* LOGOUT */
+
+  .logout-btn {
+    margin-top: 13px;
+    padding: 11px;
+
+    background: #000000;
+    color: #ffffff;
+
+    font-size: 8px;
+    letter-spacing: 1.6px;
+  }
+}
