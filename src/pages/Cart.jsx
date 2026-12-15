@@ -6,7 +6,7 @@ import Footer from "../components/Footer";
 
 import "./Cart.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://ecommerce-backend-8kfg.onrender.com/api";
 
 function Cart() {
   const [cart, setCart] = useState(null);
@@ -91,7 +91,7 @@ function Cart() {
     if (product.images && product.images.length > 0) {
       return product.images[0].startsWith("http")
         ? product.images[0]
-        : `http://localhost:5000${product.images[0]}`;
+        : `https://ecommerce-backend-8kfg.onrender.com${product.images[0]}`;
     }
 
     return "/images/no-image.png";

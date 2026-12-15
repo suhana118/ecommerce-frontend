@@ -10,7 +10,7 @@ import { toast } from "react-toastify";
 import "./Coupons.css";
 
 const API_URL =
-  "http://localhost:5000/api/coupons";
+  "https://ecommerce-backend-8kfg.onrender.com/api/coupons";
 
 function Coupons() {
   const navigate = useNavigate();

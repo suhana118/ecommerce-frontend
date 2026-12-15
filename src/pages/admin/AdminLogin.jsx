@@ -18,7 +18,7 @@ function AdminLogin() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/auth/login",
+        "https://ecommerce-backend-8kfg.onrender.com/api/auth/login",
         {
           method: "POST",
           headers: {

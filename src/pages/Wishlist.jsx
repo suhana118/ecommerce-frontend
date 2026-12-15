@@ -7,7 +7,7 @@ import Footer from "../components/Footer";
 
 import "./Wishlist.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://ecommerce-backend-8kfg.onrender.com/api";
 
 function Wishlist() {
   const navigate = useNavigate();

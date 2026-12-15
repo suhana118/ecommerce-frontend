@@ -6,7 +6,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import "./Checkout.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://ecommerce-backend-8kfg.onrender.com/api";
 
 function Checkout() {
   useEffect(() => {
@@ -1561,7 +1561,7 @@ function Checkout() {
                     !image.startsWith("http")
                   ) {
                     image =
-                      `http://localhost:5000${
+                      `https://ecommerce-backend-8kfg.onrender.com${
                         image.startsWith("/")
                           ? ""
                           : "/"

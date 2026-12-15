@@ -8,7 +8,7 @@ import toast from "react-hot-toast";
 
 import "./ProductCard.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://ecommerce-backend-8kfg.onrender.com/api";
 
 function ProductCard({ product, loading = false }) {
   const navigate = useNavigate();
@@ -127,7 +127,7 @@ function ProductCard({ product, loading = false }) {
     !productImage.startsWith("http") &&
     !productImage.startsWith("data:")
   ) {
-    productImage = `http://localhost:5000${
+    productImage = `https://ecommerce-backend-8kfg.onrender.com${
       productImage.startsWith("/") ? "" : "/"
     }${productImage}`;
   }

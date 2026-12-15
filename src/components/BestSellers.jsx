@@ -7,10 +7,10 @@ import toast from "react-hot-toast";
 import "./BestSellers.css";
 
 const API_URL =
-  "http://localhost:5000/api/products/best-sellers";
+  "https://ecommerce-backend-8kfg.onrender.com/api/products/best-sellers";
 
 const WISHLIST_API =
-  "http://localhost:5000/api/wishlist";
+  "https://ecommerce-backend-8kfg.onrender.com/api/wishlist";
 
 function BestSellers() {
   const navigate = useNavigate();
@@ -281,7 +281,7 @@ function BestSellers() {
       image &&
       !image.startsWith("http")
     ) {
-      image = `http://localhost:5000${
+      image = `https://ecommerce-backend-8kfg.onrender.com${
         image.startsWith("/")
           ? ""
           : "/"

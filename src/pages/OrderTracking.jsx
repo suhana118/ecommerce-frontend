@@ -3,7 +3,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import axios from "axios";
 import "./OrderTracking.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://ecommerce-backend-8kfg.onrender.com/api";
 
 const OrderTracking = () => {
   const location = useLocation();
@@ -94,11 +94,11 @@ const OrderTracking = () => {
 
     // Backend /uploads/... or /images/...
     if (cleanImage.startsWith("/")) {
-      return `http://localhost:5000${cleanImage}`;
+      return `https://ecommerce-backend-8kfg.onrender.com${cleanImage}`;
     }
 
     // uploads/... or images/...
-    return `http://localhost:5000/${cleanImage}`;
+    return `https://ecommerce-backend-8kfg.onrender.com/${cleanImage}`;
   };
 
   const getProductImage = (item) => {
